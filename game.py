@@ -98,7 +98,7 @@ def print_keyboard(guesses, answer):
     print("\n")
 
 
-def get_guess(guesses, valid_words):
+def get_guess(valid_words):
     """Ask the player for a valid 5-letter guess."""
     while True:
         try:
@@ -132,7 +132,7 @@ def play_game():
         for g in guesses:
             print(color_guess(g, answer))
 
-        guess = get_guess(guesses, set(VALID_GUESSES))
+        guess = get_guess(set(VALID_GUESSES))
         guesses.append(guess)
         print()
 
